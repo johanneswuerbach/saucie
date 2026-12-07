@@ -15,6 +15,9 @@
   "license": "MIT",
   "author": "Igor Ribeiro Lima <lima.igorrribeiro@gmail.com> (http://github.com/igorlima)",
   "main": "lib/index.js",
+  "files": [
+    "lib/"
+  ],
   "bin": {
     "saucie": "lib/bin.js"
   },
@@ -29,7 +32,6 @@
     "test": "mocha 'test/**/*.mjs'"
   },
   "dependencies": {
-    "@cypress/request": "^4.0.1",
     "commander": "^15.1.0",
     "cross-spawn": "^8.0.0"
   },

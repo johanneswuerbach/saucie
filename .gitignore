@@ -2,3 +2,4 @@
 node_modules/
 *.log*
 .sc-legacy/
+.claude/settings.local.json

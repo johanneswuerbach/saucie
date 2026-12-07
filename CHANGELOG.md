@@ -4,7 +4,9 @@
 
 - **Breaking:** Require Node.js 22.13 or later (declared via `engines`); Node.js 20 is no longer supported or tested
 - Upgrade `cross-spawn` to v8 (ES module, named exports)
-- Upgrade `commander` to 15.1, `@cypress/request` to 4.0.1
+- Upgrade `commander` to 15.1
+- Replace `@cypress/request` with native `fetch` for updating the Sauce job status
+- Publish only `lib/` (plus README and package.json) to npm
 - Upgrade dev dependencies: `mocha` 12, `chai` 6.3
 
 ## 4.0.2
