@@ -1,5 +1,12 @@
 # Changelog
 
+## 5.0.0
+
+- **Breaking:** Require Node.js 22.13 or later (declared via `engines`); Node.js 20 is no longer supported or tested
+- Upgrade `cross-spawn` to v8 (ES module, named exports)
+- Upgrade `commander` to 15.1, `@cypress/request` to 4.0.1
+- Upgrade dev dependencies: `mocha` 12, `chai` 6.3
+
 ## 4.0.2
 
 - Default `tunnelIdentifier` to `$GITHUB_RUN_ID`, falling back to `'saucie'` when unset

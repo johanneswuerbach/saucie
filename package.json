@@ -18,6 +18,9 @@
   "bin": {
     "saucie": "lib/bin.js"
   },
+  "engines": {
+    "node": ">=22.13.0"
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/johanneswuerbach/saucie.git"
@@ -26,12 +29,12 @@
     "test": "mocha 'test/**/*.mjs'"
   },
   "dependencies": {
-    "commander": "^15.0.0",
-    "cross-spawn": "^7.0.6",
-    "@cypress/request": "^4.0.0"
+    "@cypress/request": "^4.0.1",
+    "commander": "^15.1.0",
+    "cross-spawn": "^8.0.0"
   },
   "devDependencies": {
-    "chai": "^6.2.2",
-    "mocha": "^12.0.0"
+    "chai": "^6.3.0",
+    "mocha": "^12.0.3"
   }
 }
