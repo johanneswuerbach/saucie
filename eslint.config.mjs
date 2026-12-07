@@ -12,11 +12,16 @@ export default [
       sourceType: 'commonjs',
       globals: globals.node,
     },
+    rules: {
+      'no-var': 'error',
+      'prefer-const': 'error',
+    },
   },
   {
     // Injected into the browser under test, not run in Node
     files: ['lib/js-testing-reporter-adapter/**/*.js'],
     languageOptions: {
+      ecmaVersion: 5,
       sourceType: 'script',
       globals: {
         ...globals.browser,
@@ -26,6 +31,10 @@ export default [
         mocha: 'readonly',
         jasmine: 'readonly',
       },
+    },
+    rules: {
+      'no-var': 'off',
+      'prefer-const': 'off',
     },
   },
   {

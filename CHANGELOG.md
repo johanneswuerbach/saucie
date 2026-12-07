@@ -6,6 +6,12 @@
 - Upgrade `cross-spawn` to v8 (ES module, named exports)
 - Upgrade `commander` to 15.1
 - Replace `@cypress/request` with native `fetch` for updating the Sauce job status
+- **Breaking:** saucie no longer installs a global `unhandledRejection` handler that logged and swallowed rejections
+- **Breaking:** `connect.waitForApiReadiness(opts, { maxRetries, interval, signal, fetch })` now returns a promise instead of taking a callback
+- Download Sauce Connect and call the Sauce Labs tunnels API with `fetch`; stop readiness polling once `connect()` has failed
+- The tunnel's `close()` now also returns a promise (the callback is still supported) and resolves immediately if Sauce Connect has already exited
+- Fix the QUnit reporter leaking a global `passed` variable into the page under test
+- Modernize the code base (`const`/`let`, `async`/`await`) and lint it with ESLint
 - Publish only `lib/` (plus README and package.json) to npm
 - Upgrade dev dependencies: `mocha` 12, `chai` 6.3
 
