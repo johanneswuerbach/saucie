@@ -15,6 +15,10 @@
   "license": "MIT",
   "author": "Igor Ribeiro Lima <lima.igorrribeiro@gmail.com> (http://github.com/igorlima)",
   "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./package.json": "./package.json"
+  },
   "files": [
     "lib/"
   ],
