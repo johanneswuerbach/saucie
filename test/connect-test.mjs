@@ -24,8 +24,8 @@ async function expectRejection(promise, pattern) {
 describe('connect.prepareScBinary()', function() {
   it('preserves the SC binary path through tunnel cleanup', async function() {
     const binPath = await connect.prepareScBinary({ logger() {} }, {
-      ensureScBinaryAsync: async () => '/tmp/sc',
-      stopExistingTunnelsAsync: async () => {}
+      ensureScBinary: async () => '/tmp/sc',
+      stopExistingTunnels: async () => {}
     });
     expect(binPath).to.equal('/tmp/sc');
   });

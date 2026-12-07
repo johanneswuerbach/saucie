@@ -9,7 +9,9 @@
 - **Breaking:** saucie no longer installs a global `unhandledRejection` handler that logged and swallowed rejections
 - **Breaking:** `connect.waitForApiReadiness(opts, { maxRetries, interval, signal, fetch })` now returns a promise instead of taking a callback
 - Download Sauce Connect and call the Sauce Labs tunnels API with `fetch`; stop readiness polling once `connect()` has failed
-- The tunnel's `close()` now also returns a promise (the callback is still supported) and resolves immediately if Sauce Connect has already exited
+- **Breaking:** promise-only API: `saucie(options)` / `saucie.launch(options)` no longer accept a callback, and the tunnel's `close()` returns a promise instead of taking a callback. `close()` resolves immediately if Sauce Connect has already exited
+- **Breaking:** add an `exports` map; only `saucie` and `saucie/package.json` can be imported, not internal files such as `saucie/lib/connect`
+- **Breaking:** `connect.prepareScBinary()` test overrides are renamed to `ensureScBinary` / `stopExistingTunnels`
 - Fix the QUnit reporter leaking a global `passed` variable into the page under test
 - Modernize the code base (`const`/`let`, `async`/`await`) and lint it with ESLint
 - Publish only `lib/` (plus README and package.json) to npm
