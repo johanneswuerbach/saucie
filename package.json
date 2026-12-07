@@ -15,6 +15,9 @@
   "license": "MIT",
   "author": "Igor Ribeiro Lima <lima.igorrribeiro@gmail.com> (http://github.com/igorlima)",
   "main": "lib/index.js",
+  "files": [
+    "lib/"
+  ],
   "bin": {
     "saucie": "lib/bin.js"
   },
@@ -26,15 +29,18 @@
     "url": "git+https://github.com/johanneswuerbach/saucie.git"
   },
   "scripts": {
-    "test": "mocha 'test/**/*.mjs'"
+    "test": "mocha 'test/**/*.mjs'",
+    "lint": "eslint ."
   },
   "dependencies": {
-    "@cypress/request": "^4.0.1",
     "commander": "^15.1.0",
     "cross-spawn": "^8.0.0"
   },
   "devDependencies": {
+    "@eslint/js": "^10.0.1",
     "chai": "^6.3.0",
+    "eslint": "^10.16.0",
+    "globals": "^17.15.0",
     "mocha": "^12.0.3"
   }
 }
