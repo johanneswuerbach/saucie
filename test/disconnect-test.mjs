@@ -56,7 +56,7 @@ describe('disconnect()', function() {
         try {
           process.kill(child.pid, 0);
           child.kill('SIGKILL');
-        } catch (e) {
+        } catch {
           done();
         }
       }, 1000);

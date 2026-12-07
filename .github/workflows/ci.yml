@@ -23,6 +23,7 @@ jobs:
         with:
           node-version: ${{ matrix.node }}
       - run: npm ci
+      - run: npm run lint
       - run: npm test
         env:
           SAUCE_USERNAME: ember-cli-sauce-ci
