@@ -27,7 +27,7 @@
   },
   "dependencies": {
     "commander": "^15.0.0",
-    "cross-spawn": "^7.0.6",
+    "cross-spawn": "^8.0.0",
     "@cypress/request": "^4.0.0"
   },
   "devDependencies": {
